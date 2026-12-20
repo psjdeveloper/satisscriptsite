@@ -67,6 +67,7 @@ SatisScript currently supports three basic value types.
 | Number | Numeric values | `42` |
 | String | Text values | `"Hello"` |
 | Boolean | Logical values | `true`, `false` |
+| null | Nothing | `null` |
 
 ### Boolean Values
 
@@ -254,7 +255,23 @@ Update loop variables inside the loop body when necessary to ensure that the con
 
 For example, a condition such as `i > 4` is false when `i` starts at `0`, so the loop body will not execute.
 
-## 9. Complete Example
+## 9. Returning
+
+The following syntax, `return` allows users to set the desired exit code of their program. It can be any number from 0 to 255. An example of this is as below:
+```ss
+let a = 1;
+a = null;
+
+if (a == null) {
+    print("A Is NULL");
+    print(a == null);
+    return 0;
+} else {
+    return 1;
+}
+```
+
+## 10. Complete Example
 
 The following program demonstrates variable declaration, comparison, conditional execution, and printing.
 
@@ -287,6 +304,7 @@ HI
 | Conditionals | `if`, `else` |
 | Loops | Condition-based `for` |
 | Output | `print()` |
+| Return | `return` |
 | Comments | `#` |
 | String interpolation | F-strings |
 
