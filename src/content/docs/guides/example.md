@@ -24,6 +24,8 @@ SatisScript (SS) is a small, statically typed scripting language and interpreter
 - Single-line comments using `#`
 - F-string interpolation using `${variable}`
 - Command-line runner for `.ss` source files
+- null type for variables and conparisons.
+- return exit codes.
 - Visual Studio Code extension support
 
 ## Quick Start
